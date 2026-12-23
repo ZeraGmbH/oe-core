@@ -15,7 +15,7 @@ LIC_FILES_CHKSUM = "file://docs/license.rst;md5=17a4ea65de7a9ab42437f3131e616a7f
 PE = "2"
 
 SRC_URI = "git://git@github.com/schnitzeltony/mesa.git;protocol=ssh;branch=ai-playground-II"
-SRCREV = "19a6f32d803b8b6cbacda0a39055fc1d91f908c0"
+SRCREV = "c7be5561fa9dd0eab5b09a271ed3ab4af26dfbf3"
 S = "${WORKDIR}/git"
 
 UPSTREAM_CHECK_GITTAGREGEX = "mesa-(?P<pver>\d+(\.\d+)+)"
